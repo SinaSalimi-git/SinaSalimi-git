@@ -6,13 +6,13 @@
     Backend Engineering • Systems Programming • AI & LLM Development • Software Architecture
   </p>
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
-    <p>
-    <img src="https://media.giphy.com/media/11Fj3Kp0y0gW2Y/giphy.gif" width="180" alt="Rocket animation"/>
-  </p>
-  <p><i>Building. Experimenting. Innovating. Launching ideas into reality.</i></p>
-  
 </div>
 
+<div align="center">
+<h2>🚀 Exploring Beyond the Code</h2>
+<p>
+<img src="https://media.giphy.com/media/11Fj3Kp0y0gW2Y/giphy.gif" width="180" alt="Rocket animation"/>
+</p>
 </div>
 
 <h3 align="left">💻 Languages & Programming</h2>
