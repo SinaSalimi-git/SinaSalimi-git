@@ -8,12 +8,19 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
-💻 Languages & Programming
-
+<h2 align="center">💻 Languages & Programming</h2>
 <div align="center">
-
-!C !C++ !C# !Python !JavaScript !Java !SQL !Assembly !Bash
-
+  <ul style="display: inline-block; text-align: left; list-style-type: circle;">
+    <li>C</li>
+    <li>C++</li>
+    <li>C#</li>
+    <li>JavaScript</li>
+    <li>Python</li>
+    <li>Java</li>
+    <li>SQL</li>
+    <li>Assembly</li>
+    <li>Bash</li>
+  </ul>
 </div>
 
 <!--
