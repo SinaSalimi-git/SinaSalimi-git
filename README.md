@@ -8,6 +8,14 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
+💻 Languages & Programming
+
+<div align="center">
+
+!C !C++ !C# !Python !JavaScript !Java !SQL !Assembly !Bash
+
+</div>
+
 <!--
 **SinaSalimi-git/SinaSalimi-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
