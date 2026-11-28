@@ -9,7 +9,15 @@
 </div>
 
 <div align="center">
-  <img src="./img/rocketinspace.gif" width="250" alt="Rocket Animation">
+import { DotLottie } from '@lottiefiles/dotlottie-web';
+
+const dotLottie = new DotLottie({
+autoplay: true,
+loop: true,
+canvas: document.querySelector('#dotlottie-canvas'),
+src: "<https://lottie.host/abec08fc-51c1-4de6-b7e2-abfaa6f15e4b/UMM1LAt6IO.lottie>", // replace with your .lottie or .json file URL
+});
+
 </div>
 
 <h3 align="left">💻 Languages & Programming</h2>
