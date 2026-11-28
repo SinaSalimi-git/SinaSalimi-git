@@ -9,7 +9,6 @@
 </div>
 
 <div align="center">
-<h2>🚀 Exploring Beyond the Code</h2>
 <p>
 <img src="https://media.giphy.com/media/11Fj3Kp0y0gW2Y/giphy.gif" width="180" alt="Rocket animation"/>
 </p>
