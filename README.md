@@ -8,12 +8,6 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
-<div align="center">
-<p>
-<img src="https://lottie.host/embed/abec08fc-51c1-4de6-b7e2-abfaa6f15e4b/UMM1LAt6IO.lottie" width="180" alt="Rocket animation"/>
-</p>
-</div>
-
 <h3 align="left">💻 Languages & Programming</h2>
 <div align="left">
   <ul style="display: inline-block; text-align: left; list-style-type: circle;">
