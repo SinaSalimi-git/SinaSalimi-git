@@ -10,7 +10,7 @@
 
 <div align="center">
 <p>
-<img src="https://media.giphy.com/media/11Fj3Kp0y0gW2Y/giphy.gif" width="180" alt="Rocket animation"/>
+<img src="https://lottie.host/embed/abec08fc-51c1-4de6-b7e2-abfaa6f15e4b/UMM1LAt6IO.lottie" width="180" alt="Rocket animation"/>
 </p>
 </div>
 
