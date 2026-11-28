@@ -8,16 +8,6 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
-<div align="center">
-  <table>
-    <tr>
-      <td bgcolor="#0D1117" align="center">
-        <img src="./img/rocket.gif" width="250" alt="Rocket Animation">
-      </td>
-    </tr>
-  </table>
-</div>
-
 <h3 align="left">💻 Languages & Programming</h2>
 <div align="left">
   <ul style="display: inline-block; text-align: left; list-style-type: circle;">
