@@ -8,29 +8,8 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
-<div>
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Lottie Animation</title>
-  </head>
-  <body>
-    <canvas id="dotlottie-canvas" style="width: 300px; height: 300px;"></canvas>
-    <canvas id="canvas" width="300" height="300"></canvas>
-    <script type="module">
-      import { DotLottie } from "<https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web/+esm>";
-      new DotLottie({
-        autoplay: true,
-        loop: true,
-        canvas: document.getElementById("canvas"),
-        src: "<https://lottie.host/embed/abec08fc-51c1-4de6-b7e2-abfaa6f15e4b/UMM1LAt6IO.lottie>", // replace with your .lottie or .json file URL
-      });
-    </script>
-  </body>
-</html>
-
+<div align="center">
+  <img src="./img/rocketinspace.gif" width="250" alt="Rocket Animation">
 </div>
 
 <h3 align="left">💻 Languages & Programming</h2>
