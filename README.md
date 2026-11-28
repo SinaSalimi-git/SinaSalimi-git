@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+<div align="center">
+  <h3>⚡ Software Engineer</h3>
+  <p>
+    Backend Engineering • Systems Programming • AI & LLM Development • Software Architecture
+  </p>
+  <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
+</div>
+
 <!--
 **SinaSalimi-git/SinaSalimi-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
