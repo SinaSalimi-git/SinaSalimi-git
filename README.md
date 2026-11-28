@@ -8,7 +8,7 @@
   <p><i>Building robust systems and exploring the frontiers of intelligent software.</i></p>
 </div>
 
-<h2 align="center">💻 Languages & Programming</h2>
+<h3 align="left">💻 Languages & Programming</h2>
 <div align="left">
   <ul style="display: inline-block; text-align: left; list-style-type: circle;">
     <li>C</li>
