@@ -9,7 +9,13 @@
 </div>
 
 <div align="center">
-  <img src="img/Rocket in space.gif" width="250" alt="Rocket Animation">
+  <table>
+    <tr>
+      <td bgcolor="#0D1117" align="center">
+        <img src="./img/rocket.gif" width="250" alt="Rocket Animation">
+      </td>
+    </tr>
+  </table>
 </div>
 
 <h3 align="left">💻 Languages & Programming</h2>
